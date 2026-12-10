@@ -72,7 +72,7 @@ Just Eat Takeaway.com is a leading global online food-delivery marketplace, form
 
 Everything profiled for Just Eat is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/just-eat/](https://apis.io/providers/just-eat/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (32)
 
 - [Just Eat Attempted Delivery API](https://apis.io/apis/just-eat/just-eat-attempted-delivery-api-api/) — The Attempted Delivery API API from Just Eat — 2 operation(s) for attempted delivery api.
 - [Just Eat Attempted Delivery Webhooks API](https://apis.io/apis/just-eat/just-eat-attempted-delivery-webhooks-api/) — The Attempted Delivery Webhooks API from Just Eat — 2 operation(s) for attempted delivery webhooks.
@@ -96,7 +96,16 @@ Everything profiled for Just Eat is published on APIs.io rather than in this rep
 - [Just Eat RestaurantQueries Webhooks API](https://apis.io/apis/just-eat/just-eat-restaurantqueries-webhooks-api/) — The RestaurantQueries Webhooks API from Just Eat — 1 operation(s) for restaurantqueries webhooks.
 - [Just Eat Restaurants API](https://apis.io/apis/just-eat/just-eat-restaurants-api/) — The Restaurants API from Just Eat — 15 operation(s) for restaurants.
 - [Just Eat Search API](https://apis.io/apis/just-eat/just-eat-search-api/) — The Search API from Just Eat — 2 operation(s) for search.
-- [Just Eat Delivery fee API](https://apis.io/apis/just-eat/just-eat-delivery-fee-api/) — The Delivery fee API from Just Eat — 1 operation(s) for delivery fee.
+- [Just Eat Jet Connect API](https://apis.io/apis/just-eat/just-eat-jet-connect-api/) — The jet-connect API from Just Eat, for jet-connect.
+- [Just Eat JET Connect for Dispatch Orders API](https://apis.io/apis/just-eat/just-eat-jet-connect-for-dispatch-orders-api/) — The JET Connect for Dispatch Orders API from Just Eat, for jet connect for dispatch orders.
+- [Just Eat JET Connect for Manage Order Status API](https://apis.io/apis/just-eat/just-eat-jet-connect-for-manage-order-status-api/) — The JET Connect for Manage Order Status API from Just Eat, for jet connect for manage order status.
+- [Just Eat JET Connect for Manage Partner Availability API](https://apis.io/apis/just-eat/just-eat-jet-connect-for-manage-partner-availability-api/) — The JET Connect for Manage Partner Availability API from Just Eat, for jet connect for manage partner availability.
+- [Just Eat JET Connect for Manage Product Catalogue API](https://apis.io/apis/just-eat/just-eat-jet-connect-for-manage-product-catalogue-api/) — The JET Connect for Manage Product Catalogue API from Just Eat, for jet connect for manage product catalogue.
+- [Just Eat JET Connect for Process Partner Onboarding API](https://apis.io/apis/just-eat/just-eat-jet-connect-for-process-partner-onboarding-api/) — The JET Connect for Process Partner Onboarding API from Just Eat, for jet connect for process partner onboarding.
+- [Just Eat Logistic Management API](https://apis.io/apis/just-eat/just-eat-logistic-management-api/) — The Logistic Management API from Just Eat, for logistic management.
+- [Just Eat Manage Order Journey API](https://apis.io/apis/just-eat/just-eat-manage-order-journey-api/) — The Manage Order Journey API from Just Eat, for manage order journey.
+- [Just Eat Operate Platform API](https://apis.io/apis/just-eat/just-eat-operate-platform-api/) — The Operate Platform API from Just Eat, for operate platform.
+- [Just Eat Delivery fee API](https://apis.io/apis/just-eat/just-eat-delivery-fee-api/) — The Delivery fee API from Just Eat, for delivery fee.
 
 ### Published properties
 
@@ -113,6 +122,49 @@ Event-driven and webhook contracts.
 Model Context Protocol servers that expose the API to agents.
 
 - [just-eat](https://apis.io/servers/just-eat/just-eat/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Just Eat Agentic Access](https://apis.io/agentic-access/just-eat/just-eat-agentic-access/)
+
+#### JSON Schema (69)
+
+The data models the API reads and writes.
+
+- [acceptance-requested](https://apis.io/schemas/just-eat/just-eat-acceptance-requested/)
+- [attempted-delivery-created](https://apis.io/schemas/just-eat/just-eat-attempted-delivery-created/)
+- [attempted-delivery-resolved](https://apis.io/schemas/just-eat/just-eat-attempted-delivery-resolved/)
+- [attempted-delivery-response-received](https://apis.io/schemas/just-eat/just-eat-attempted-delivery-response-received/)
+- [AutoCompleteSearchResponse](https://apis.io/schemas/just-eat/just-eat-auto-complete-search-response/)
+- [ChannelSubscriptions](https://apis.io/schemas/just-eat/just-eat-channel-subscriptions/)
+- [ChannelSubscriptionsWithDerivedField](https://apis.io/schemas/just-eat/just-eat-channel-subscriptions-with-derived-field/)
+- [CheckoutGetResponse](https://apis.io/schemas/just-eat/just-eat-checkout-get-response/)
+- [CheckoutUpdateRequest](https://apis.io/schemas/just-eat/just-eat-checkout-update-request/)
+- [CheckoutUpdateResponse](https://apis.io/schemas/just-eat/just-eat-checkout-update-response/)
+- [ClaimsResponse](https://apis.io/schemas/just-eat/just-eat-claims-response/)
+- [CommunicationPreferences](https://apis.io/schemas/just-eat/just-eat-communication-preferences/)
+- [connectorder-list](https://apis.io/schemas/just-eat/just-eat-connectorder-list/)
+- [ConsumerCreate](https://apis.io/schemas/just-eat/just-eat-consumer-create/)
+- [ConsumerCreateResponse](https://apis.io/schemas/just-eat/just-eat-consumer-create-response/)
+- [create-attempted-delivery](https://apis.io/schemas/just-eat/just-eat-create-attempted-delivery/)
+- [create-delivery-pool](https://apis.io/schemas/just-eat/just-eat-create-delivery-pool/)
+- [CreateRestaurantCompensationQuery](https://apis.io/schemas/just-eat/just-eat-create-restaurant-compensation-query/)
+- [DaasDaaSDeliveryRequest](https://apis.io/schemas/just-eat/just-eat-daas-daa-sdelivery-request/)
+- [DaasDaaSEstimateRequest](https://apis.io/schemas/just-eat/just-eat-daas-daa-sestimate-request/)
+- [delivery-driver-assigned-details](https://apis.io/schemas/just-eat/just-eat-delivery-driver-assigned-details/)
+- [delivery-driver-details-with-eta](https://apis.io/schemas/just-eat/just-eat-delivery-driver-details-with-eta/)
+- [delivery-driver-location](https://apis.io/schemas/just-eat/just-eat-delivery-driver-location/)
+- [delivery-driver-unassigned-details](https://apis.io/schemas/just-eat/just-eat-delivery-driver-unassigned-details/)
+- [DeliveryPoolDeliveryPoolHours](https://apis.io/schemas/just-eat/just-eat-delivery-pool-delivery-pool-hours/)
+- …and 44 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Just Eat Context](https://apis.io/jsonld/just-eat/just-eat-context/)
 
 #### Collections (24)
 
@@ -143,11 +195,18 @@ Postman and Open Collection request collections.
 - [Just Eat UK Attempted Delivery API Restaurants API](https://apis.io/collections/just-eat/open-just-eat-restaurants-api/)
 - [Just Eat UK Attempted Delivery API Search API](https://apis.io/collections/just-eat/open-just-eat-search-api/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Just Eat Delivery Pools Api Api Certification Overlay](https://apis.io/overlays/just-eat/just-eat-delivery-pools-api-api-certification-overlay/)
 - [Just Eat Uk Overlay](https://apis.io/overlays/just-eat/just-eat-uk-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Just Eat API Rules](https://apis.io/rules/just-eat/just-eat-rules/)
 
 #### Security (2)
 
@@ -169,18 +228,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 57.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 10.5 |
+| Contract quality | 63.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.7 |
-| Access clarity | 10.5 |
+| Access clarity | 12.8 |
 
-**Agent readiness 32.1** — agent-ready
+**Agent readiness 34.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -193,18 +252,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | documented (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/just-eat/](https://apis.io/providers/just-eat/).
 
