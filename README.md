@@ -129,7 +129,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Just Eat Agentic Access](https://apis.io/agentic-access/just-eat/just-eat-agentic-access/)
 
-#### JSON Schema (69)
+#### JSON Schema (94)
 
 The data models the API reads and writes.
 
@@ -152,13 +152,13 @@ The data models the API reads and writes.
 - [create-delivery-pool](https://apis.io/schemas/just-eat/just-eat-create-delivery-pool/)
 - [CreateRestaurantCompensationQuery](https://apis.io/schemas/just-eat/just-eat-create-restaurant-compensation-query/)
 - [DaasDaaSDeliveryRequest](https://apis.io/schemas/just-eat/just-eat-daas-daa-sdelivery-request/)
+- [DaasDaaSDeliveryStatusResponse](https://apis.io/schemas/just-eat/just-eat-daas-daa-sdelivery-status-response/)
 - [DaasDaaSEstimateRequest](https://apis.io/schemas/just-eat/just-eat-daas-daa-sestimate-request/)
-- [delivery-driver-assigned-details](https://apis.io/schemas/just-eat/just-eat-delivery-driver-assigned-details/)
-- [delivery-driver-details-with-eta](https://apis.io/schemas/just-eat/just-eat-delivery-driver-details-with-eta/)
-- [delivery-driver-location](https://apis.io/schemas/just-eat/just-eat-delivery-driver-location/)
-- [delivery-driver-unassigned-details](https://apis.io/schemas/just-eat/just-eat-delivery-driver-unassigned-details/)
-- [DeliveryPoolDeliveryPoolHours](https://apis.io/schemas/just-eat/just-eat-delivery-pool-delivery-pool-hours/)
-- …and 44 more published on APIs.io
+- [DaasDaaSEstimateResponse](https://apis.io/schemas/just-eat/just-eat-daas-daa-sestimate-response/)
+- [DaasDaaSNotificationConfigRequest](https://apis.io/schemas/just-eat/just-eat-daas-daa-snotification-config-request/)
+- [DaasDaasConnectTokenRequest](https://apis.io/schemas/just-eat/just-eat-daas-daas-connect-token-request/)
+- [DaasDaasKeycloakAuthResponse](https://apis.io/schemas/just-eat/just-eat-daas-daas-keycloak-auth-response/)
+- …and 69 more published on APIs.io
 
 #### JSON-LD (1)
 
