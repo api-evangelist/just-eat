@@ -219,7 +219,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](http://www.just-eat.com/)
+- [Website](https://www.just-eat.co.uk/)
 - [Documentation](https://uk.api.just-eat.io/docs)
 - [API reference](https://uk.api.just-eat.io/docs/jetconnect/index.html)
 - [Blog](https://tech.justeattakeaway.com/)
